@@ -1,7 +1,7 @@
 url: https://api.app-parsepoint.com/api/status/celery-worker/health/
 status: up
 code: 200
-responseTime: 226
-lastUpdated: 2026-12-12T12:12:59.908Z
+responseTime: 203
+lastUpdated: 2026-12-13T09:55:44.925Z
 startTime: 2026-01-23T01:08:34.043Z
 generator: Upptime <https://github.com/upptime/upptime>
